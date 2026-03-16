@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Asad Shabbir · Full Stack Web Development Packages</title>
+    <title>Asad Shabbir · Full Stack Developer</title>
     
     <!-- Bootstrap 5 -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -220,51 +220,6 @@
             border-radius: 27px;
         }
         
-        .banner-overlay {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: linear-gradient(135deg, rgba(99, 102, 241, 0.3), rgba(139, 92, 246, 0.3));
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
-            color: white;
-            border-radius: 27px;
-        }
-        
-        .banner-overlay h2 {
-            font-size: 3.5rem;
-            font-weight: 800;
-            font-family: 'Space Grotesk', sans-serif;
-            letter-spacing: -2px;
-            margin-bottom: 0.5rem;
-            text-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
-            animation: fadeInUp 1s ease;
-        }
-        
-        .banner-overlay p {
-            font-size: 1.5rem;
-            font-weight: 500;
-            opacity: 0.9;
-            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
-            animation: fadeInUp 1s ease 0.2s both;
-        }
-        
-        @keyframes fadeInUp {
-            from {
-                opacity: 0;
-                transform: translateY(30px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-        
         .hero-content {
             padding-right: 3rem;
         }
@@ -311,6 +266,7 @@
             display: inline-flex;
             align-items: center;
             gap: 0.5rem;
+            cursor: pointer;
         }
         
         .btn-gradient:hover {
@@ -432,22 +388,234 @@
             letter-spacing: -2px;
         }
         
-        /* ===== PACKAGES SECTION ===== */
-        .packages-section {
+        /* ===== ABOUT SECTION ===== */
+        .about-section {
             padding: 100px 0;
-            background: linear-gradient(180deg, var(--dark) 0%, #050505 100%);
-            position: relative;
+        }
+        
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+        }
+        
+        @media (max-width: 768px) {
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        /* ===== EXPERIENCE CARD ===== */
+        .exp-card {
+            background: var(--glass);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--glass-border);
+            border-radius: 30px;
+            padding: 2rem;
+            height: 100%;
+            transition: all 0.3s;
+        }
+        
+        .exp-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 30px 40px rgba(0, 0, 0, 0.3);
+        }
+        
+        .exp-card h3 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            font-family: 'Space Grotesk', sans-serif;
+        }
+        
+        .exp-item {
+            margin-bottom: 1.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--glass-border);
+        }
+        
+        .exp-item:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+        
+        .exp-title {
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 0.25rem;
+        }
+        
+        .exp-company {
+            color: var(--primary);
+            font-weight: 600;
+            font-size: 0.95rem;
+            margin-bottom: 0.25rem;
+        }
+        
+        .exp-date {
+            color: var(--gray);
+            font-size: 0.85rem;
+            margin-bottom: 0.75rem;
+        }
+        
+        .exp-list {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .exp-list li {
+            color: var(--gray);
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.9rem;
+        }
+        
+        .exp-list li i {
+            color: var(--success);
+            font-size: 0.875rem;
+        }
+        
+        /* ===== SKILLS ===== */
+        .skills-container {
+            background: var(--glass);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--glass-border);
+            border-radius: 30px;
+            padding: 2rem;
+            height: 100%;
+        }
+        
+        .skills-container:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 30px 40px rgba(0, 0, 0, 0.3);
+            transition: all 0.3s;
+        }
+        
+        .skills-container h3 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            font-family: 'Space Grotesk', sans-serif;
+        }
+        
+        .skill-item {
+            margin-bottom: 1.5rem;
+        }
+        
+        .skill-info {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+        }
+        
+        .skill-info span:last-child {
+            color: var(--primary);
+        }
+        
+        .progress {
+            height: 8px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
             overflow: hidden;
         }
         
-        .packages-section::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            height: 1px;
+        .progress-bar {
             background: var(--gradient-1);
+            border-radius: 10px;
+        }
+        
+        /* ===== SERVICES SECTION ===== */
+        .services-section {
+            padding: 100px 0;
+            background: linear-gradient(180deg, var(--dark) 0%, #050505 100%);
+        }
+        
+        .core-services {
+            background: var(--glass);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--glass-border);
+            border-radius: 50px;
+            padding: 3rem;
+            margin-bottom: 3rem;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+        
+        .service-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 1rem;
+            background: rgba(255, 255, 255, 0.02);
+            border-radius: 15px;
+            transition: all 0.3s;
+        }
+        
+        .service-item:hover {
+            background: rgba(99, 102, 241, 0.1);
+            transform: translateX(5px);
+        }
+        
+        .service-item i {
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--gradient-1);
+            border-radius: 10px;
+            color: white;
+            font-size: 1.2rem;
+        }
+        
+        .service-item span {
+            font-weight: 500;
+            font-size: 1rem;
+        }
+        
+        .extra-services {
+            margin-top: 2rem;
+        }
+        
+        .service-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.75rem 1.5rem;
+            background: var(--glass);
+            border: 1px solid var(--glass-border);
+            border-radius: 50px;
+            margin: 0.5rem;
+            transition: all 0.3s;
+            font-size: 0.9rem;
+        }
+        
+        .service-tag:hover {
+            border-color: var(--primary);
+            transform: translateY(-2px);
+        }
+        
+        .service-tag i {
+            color: var(--success);
+        }
+        
+        .service-tag small {
+            color: var(--primary);
+            font-weight: 600;
+            margin-left: 0.5rem;
+        }
+        
+        /* ===== PACKAGES SECTION ===== */
+        .packages-section {
+            padding: 100px 0;
         }
         
         .package-card {
@@ -622,94 +790,7 @@
         .package-ecommerce .package-icon { background: linear-gradient(135deg, #f59e0b, #ef4444); }
         .package-ecommerce .package-price { background: linear-gradient(135deg, #f59e0b, #ef4444); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
         
-        /* Extra Services */
-        .extra-services {
-            margin-top: 4rem;
-        }
-        
-        .service-tag {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            padding: 0.75rem 1.5rem;
-            background: var(--glass);
-            border: 1px solid var(--glass-border);
-            border-radius: 50px;
-            margin: 0.5rem;
-            transition: all 0.3s;
-            font-size: 0.9rem;
-        }
-        
-        .service-tag:hover {
-            border-color: var(--primary);
-            transform: translateY(-2px);
-        }
-        
-        .service-tag i {
-            color: var(--success);
-        }
-        
-        .service-tag span {
-            color: var(--light);
-            font-weight: 500;
-        }
-        
-        .service-tag small {
-            color: var(--primary);
-            font-weight: 600;
-            margin-left: 0.5rem;
-        }
-        
-        /* Services List */
-        .services-list {
-            margin-top: 4rem;
-            padding: 3rem;
-            background: var(--glass);
-            backdrop-filter: blur(10px);
-            border: 1px solid var(--glass-border);
-            border-radius: 50px;
-        }
-        
-        .services-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 1rem;
-            margin-top: 2rem;
-        }
-        
-        .service-item {
-            display: flex;
-            align-items: center;
-            gap: 1rem;
-            padding: 0.75rem;
-            background: rgba(255, 255, 255, 0.02);
-            border-radius: 15px;
-            transition: all 0.3s;
-        }
-        
-        .service-item:hover {
-            background: rgba(99, 102, 241, 0.1);
-            transform: translateX(5px);
-        }
-        
-        .service-item i {
-            width: 35px;
-            height: 35px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            background: var(--gradient-1);
-            border-radius: 10px;
-            color: white;
-            font-size: 1rem;
-        }
-        
-        .service-item span {
-            font-weight: 500;
-            font-size: 0.9rem;
-        }
-        
-        /* ===== PROJECT CARDS ===== */
+        /* ===== PROJECTS SECTION ===== */
         .project-card {
             background: var(--glass);
             backdrop-filter: blur(10px);
@@ -718,7 +799,6 @@
             overflow: hidden;
             transition: all 0.5s;
             height: 100%;
-            position: relative;
         }
         
         .project-card:hover {
@@ -798,115 +878,18 @@
             color: var(--primary);
         }
         
-        /* ===== EXPERIENCE CARD ===== */
-        .exp-card {
-            background: var(--glass);
-            backdrop-filter: blur(10px);
-            border: 1px solid var(--glass-border);
-            border-radius: 30px;
-            padding: 2rem;
-            height: 100%;
-            transition: all 0.3s;
+        /* ===== CONTACT SECTION ===== */
+        .contact-section {
+            padding: 100px 0;
+            background: linear-gradient(180deg, var(--dark) 0%, #050505 100%);
         }
         
-        .exp-card:hover {
-            transform: translateY(-10px);
-            box-shadow: 0 30px 40px rgba(0, 0, 0, 0.3);
-        }
-        
-        .exp-card h3 {
-            font-size: 1.5rem;
-            font-weight: 700;
-            margin-bottom: 1.5rem;
-            font-family: 'Space Grotesk', sans-serif;
-        }
-        
-        .exp-item {
-            margin-bottom: 1.5rem;
-            padding-bottom: 1.5rem;
-            border-bottom: 1px solid var(--glass-border);
-        }
-        
-        .exp-item:last-child {
-            border-bottom: none;
-            padding-bottom: 0;
-        }
-        
-        .exp-title {
-            font-size: 1.1rem;
-            font-weight: 700;
-            margin-bottom: 0.25rem;
-        }
-        
-        .exp-company {
-            color: var(--primary);
-            font-weight: 600;
-            font-size: 0.9rem;
-            margin-bottom: 0.25rem;
-        }
-        
-        .exp-date {
-            color: var(--gray);
-            font-size: 0.8rem;
-            margin-bottom: 0.75rem;
-        }
-        
-        .exp-list {
-            list-style: none;
-            padding: 0;
-        }
-        
-        .exp-list li {
-            color: var(--gray);
-            margin-bottom: 0.5rem;
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-            font-size: 0.9rem;
-        }
-        
-        .exp-list li i {
-            color: var(--primary);
-            font-size: 0.75rem;
-        }
-        
-        /* ===== SKILLS ===== */
-        .skill-item {
-            margin-bottom: 1.5rem;
-        }
-        
-        .skill-info {
-            display: flex;
-            justify-content: space-between;
-            margin-bottom: 0.5rem;
-            font-weight: 500;
-        }
-        
-        .skill-info span:last-child {
-            color: var(--primary);
-        }
-        
-        .progress {
-            height: 8px;
-            background: var(--glass);
-            border-radius: 10px;
-            overflow: hidden;
-        }
-        
-        .progress-bar {
-            background: var(--gradient-1);
-            border-radius: 10px;
-        }
-        
-        /* ===== CONTACT CARD ===== */
         .contact-card {
             background: var(--glass);
             backdrop-filter: blur(10px);
             border: 1px solid var(--glass-border);
             border-radius: 50px;
             padding: 3rem;
-            position: relative;
-            overflow: hidden;
         }
         
         .contact-info h3 {
@@ -925,11 +908,11 @@
             display: flex;
             align-items: center;
             gap: 1rem;
-            padding: 0.75rem 1rem;
-            background: var(--glass);
+            padding: 1rem 1.5rem;
+            background: rgba(255, 255, 255, 0.02);
             border: 1px solid var(--glass-border);
             border-radius: 15px;
-            margin-bottom: 0.75rem;
+            margin-bottom: 1rem;
             transition: all 0.3s;
         }
         
@@ -939,26 +922,50 @@
         }
         
         .contact-detail i {
-            width: 35px;
-            height: 35px;
+            width: 45px;
+            height: 45px;
             display: flex;
             align-items: center;
             justify-content: center;
             background: var(--gradient-1);
-            border-radius: 10px;
+            border-radius: 12px;
             color: white;
+            font-size: 1.2rem;
+        }
+        
+        .contact-detail span {
+            color: var(--light);
+            font-size: 1rem;
+        }
+        
+        .contact-form {
+            background: rgba(255, 255, 255, 0.02);
+            border-radius: 30px;
+            padding: 2rem;
+        }
+        
+        .contact-form .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        .contact-form label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--gray);
+            font-weight: 500;
         }
         
         .contact-form input,
         .contact-form textarea,
         .contact-form select {
-            background: var(--glass);
+            width: 100%;
+            padding: 1rem 1.2rem;
+            background: rgba(255, 255, 255, 0.03);
             border: 1px solid var(--glass-border);
             border-radius: 15px;
-            padding: 0.75rem 1rem;
-            color: white;
-            width: 100%;
-            margin-bottom: 1rem;
+            color: var(--light);
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
             transition: all 0.3s;
         }
         
@@ -967,12 +974,48 @@
         .contact-form select:focus {
             outline: none;
             border-color: var(--primary);
-            box-shadow: 0 0 20px rgba(99, 102, 241, 0.3);
+            background: rgba(99, 102, 241, 0.1);
+        }
+        
+        .contact-form input::placeholder,
+        .contact-form textarea::placeholder {
+            color: rgba(255, 255, 255, 0.3);
+        }
+        
+        .contact-form select {
+            cursor: pointer;
         }
         
         .contact-form select option {
             background: var(--dark);
-            color: white;
+            color: var(--light);
+        }
+        
+        .contact-form button {
+            width: 100%;
+            padding: 1rem;
+            font-size: 1.1rem;
+            margin-top: 1rem;
+        }
+        
+        .form-message {
+            text-align: center;
+            padding: 1rem;
+            border-radius: 15px;
+            margin-top: 1rem;
+            font-weight: 500;
+        }
+        
+        .form-message.success {
+            background: rgba(16, 185, 129, 0.1);
+            color: #10b981;
+            border: 1px solid rgba(16, 185, 129, 0.2);
+        }
+        
+        .form-message.error {
+            background: rgba(239, 68, 68, 0.1);
+            color: #ef4444;
+            border: 1px solid rgba(239, 68, 68, 0.2);
         }
         
         /* ===== FOOTER ===== */
@@ -1038,14 +1081,13 @@
         /* ===== RESPONSIVE ===== */
         @media (max-width: 1200px) {
             .hero h1 { font-size: 3.5rem; }
-            .banner-overlay h2 { font-size: 2.5rem; }
             .section-header h2 { font-size: 3rem; }
         }
         
         @media (max-width: 992px) {
             .hero-content {
-                padding-right: 0;
                 text-align: center;
+                padding-right: 0;
                 margin-bottom: 3rem;
             }
             .stats-wrapper { justify-content: center; }
@@ -1053,13 +1095,11 @@
         
         @media (max-width: 768px) {
             .hero h1 { font-size: 2.5rem; }
-            .banner-overlay h2 { font-size: 2rem; }
-            .banner-overlay p { font-size: 1rem; }
-            .stats-wrapper { gap: 1.5rem; }
             .float-card { display: none; }
-            .package-price { font-size: 1.8rem; }
-            .services-grid { grid-template-columns: 1fr; }
             .contact-card { padding: 2rem; }
+            .section-header h2 { font-size: 2.5rem; }
+            .core-services { padding: 2rem; }
+            .about-grid { grid-template-columns: 1fr; }
         }
         
         @media (max-width: 576px) {
@@ -1089,10 +1129,10 @@
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto">
                     <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
                     <li class="nav-item"><a class="nav-link" href="#packages">Packages</a></li>
                     <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
                     <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
                 </ul>
             </div>
@@ -1147,9 +1187,6 @@
                 <div class="col-lg-6" data-aos="fade-left">
                     <div class="hero-banner">
                         <img src="image.png" alt="Asad Shabbir Banner">
-                        
-                            
-                        </div>
                     </div>
                     
                     <div class="floating-cards">
@@ -1170,6 +1207,166 @@
                             <span>Bootstrap 5</span>
                         </div>
                     </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">
+                    <i class="fas fa-user me-2"></i>ABOUT ME
+                </span>
+                <h2>Experience & <span class="gradient-text">Skills</span></h2>
+                <p class="text-secondary">Professional background and technical expertise</p>
+            </div>
+            
+            <div class="about-grid">
+                <!-- Experience -->
+                <div data-aos="fade-right">
+                    <div class="exp-card">
+                        <h3><i class="fas fa-briefcase me-2 gradient-text"></i> Work Experience</h3>
+                        
+                        <div class="exp-item">
+                            <div class="exp-title">Full Stack Developer</div>
+                            <div class="exp-company">WebEductors · Software Company</div>
+                            <div class="exp-date">2025 - Present · 1+ year</div>
+                            <ul class="exp-list">
+                                <li><i class="fas fa-check-circle"></i> Developed 10+ web applications using Laravel & MySQL</li>
+                                <li><i class="fas fa-check-circle"></i> Built responsive interfaces with Bootstrap & JavaScript</li>
+                                <li><i class="fas fa-check-circle"></i> Led team of 3 junior developers on client projects</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="exp-item">
+                            <div class="exp-title">Freelance Web Developer</div>
+                            <div class="exp-company">Self-Employed · International Clients</div>
+                            <div class="exp-date">2024 - Present</div>
+                            <ul class="exp-list">
+                                <li><i class="fas fa-check-circle"></i> Delivered 15+ projects for clients in USA, UK, UAE</li>
+                                <li><i class="fas fa-check-circle"></i> 100% client satisfaction rate</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="exp-item">
+                            <div class="exp-title">Education</div>
+                            <div class="exp-company">COMSATS University · BSCS</div>
+                            <div class="exp-date">2021 - 2025</div>
+                            <ul class="exp-list">
+                                <li><i class="fas fa-check-circle"></i> BS Computer Science (BSCS)</li>
+                                <li><i class="fas fa-check-circle"></i> ICS from Multan Board · A+ Grade</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Skills -->
+                <div data-aos="fade-left">
+                    <div class="skills-container">
+                        <h3><i class="fas fa-code me-2 gradient-text"></i> Technical Skills</h3>
+                        
+                        <h4 class="mt-4 mb-3">Frontend Development</h4>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>HTML5 / CSS3</span>
+                                <span>95%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>JavaScript (ES6+)</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Bootstrap 5</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        
+                        <h4 class="mt-5 mb-3">Backend & Database</h4>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Laravel</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>PHP</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>MySQL</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 90%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SERVICES SECTION ===== -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">
+                    <i class="fas fa-cog me-2"></i>SERVICES
+                </span>
+                <h2>What <span class="gradient-text">I Offer</span></h2>
+                <p class="text-secondary">Comprehensive web development solutions</p>
+            </div>
+            
+            <div class="core-services" data-aos="zoom-in">
+                <h3 class="text-center gradient-text mb-4">⭐ Core Development Services</h3>
+                <div class="services-grid">
+                    <div class="service-item"><i class="fas fa-paint-brush"></i> <span>Website Design</span></div>
+                    <div class="service-item"><i class="fas fa-mobile-alt"></i> <span>Responsive Development</span></div>
+                    <div class="service-item"><i class="fas fa-code"></i> <span>Frontend Development</span></div>
+                    <div class="service-item"><i class="fas fa-server"></i> <span>Backend Development</span></div>
+                    <div class="service-item"><i class="fas fa-layer-group"></i> <span>Full Stack Development</span></div>
+                    <div class="service-item"><i class="fas fa-user-tie"></i> <span>Portfolio Websites</span></div>
+                    <div class="service-item"><i class="fas fa-building"></i> <span>Business Websites</span></div>
+                    <div class="service-item"><i class="fas fa-blog"></i> <span>Blog Systems</span></div>
+                </div>
+            </div>
+            
+            <div class="extra-services" data-aos="fade-up">
+                <h3 class="text-center gradient-text mb-4">🚀 Value-Added Services</h3>
+                <div class="d-flex flex-wrap justify-content-center">
+                    <span class="service-tag"><i class="fas fa-bolt"></i> Speed Optimization <small>$50</small></span>
+                    <span class="service-tag"><i class="fas fa-bug"></i> Bug Fix <small>$30</small></span>
+                    <span class="service-tag"><i class="fas fa-paint-brush"></i> Landing Page <small>$70</small></span>
+                    <span class="service-tag"><i class="fas fa-cloud-upload-alt"></i> Deployment <small>$40</small></span>
+                    <span class="service-tag"><i class="fas fa-chart-line"></i> SEO <small>$60</small></span>
                 </div>
             </div>
         </div>
@@ -1196,34 +1393,14 @@
                         </div>
                         <h3 class="package-name">Basic</h3>
                         <div class="package-price">$80–$120 <small>/project</small></div>
-                        <p class="package-description">Perfect for small businesses and startups</p>
-                        
                         <ul class="package-features">
-                            <li><i class="fas fa-check-circle"></i> Responsive Website (3 Pages)</li>
+                            <li><i class="fas fa-check-circle"></i> 3 Pages Website</li>
                             <li><i class="fas fa-check-circle"></i> HTML + CSS + Bootstrap</li>
-                            <li><i class="fas fa-check-circle"></i> Mobile Friendly Layout</li>
+                            <li><i class="fas fa-check-circle"></i> Mobile Friendly</li>
                             <li><i class="fas fa-check-circle"></i> Contact Form</li>
-                            <li><i class="fas fa-check-circle"></i> Basic Animations</li>
-                            <li><i class="fas fa-check-circle"></i> SEO Friendly Structure</li>
-                            <li><i class="fas fa-check-circle"></i> Fast Loading Website</li>
                         </ul>
-                        
-                        <div class="package-pages">
-                            <h5>Pages Included:</h5>
-                            <div class="page-tags">
-                                <span class="page-tag">Home</span>
-                                <span class="page-tag">About</span>
-                                <span class="page-tag">Contact</span>
-                            </div>
-                        </div>
-                        
-                        <div class="delivery-time">
-                            <i class="fas fa-clock"></i> Delivery: 3 Days
-                        </div>
-                        
-                        <a href="#contact" class="btn-gradient w-100 mt-3" style="justify-content: center; padding: 0.75rem;">
-                            <i class="fas fa-handshake"></i> Get Started
-                        </a>
+                        <div class="delivery-time"><i class="fas fa-clock"></i> 3 Days</div>
+                        <a href="#contact" class="btn-gradient w-100 mt-3">Get Started</a>
                     </div>
                 </div>
                 
@@ -1236,38 +1413,14 @@
                         </div>
                         <h3 class="package-name">Standard</h3>
                         <div class="package-price">$200–$350 <small>/project</small></div>
-                        <p class="package-description">Professional websites for growing businesses</p>
-                        
                         <ul class="package-features">
-                            <li><i class="fas fa-check-circle"></i> 5 to 7 Pages Website</li>
-                            <li><i class="fas fa-check-circle"></i> HTML + CSS + Bootstrap + JS</li>
+                            <li><i class="fas fa-check-circle"></i> 5-7 Pages Website</li>
+                            <li><i class="fas fa-check-circle"></i> HTML + CSS + JS</li>
                             <li><i class="fas fa-check-circle"></i> Modern UI Design</li>
-                            <li><i class="fas fa-check-circle"></i> Responsive All Devices</li>
-                            <li><i class="fas fa-check-circle"></i> Contact Form + Validation</li>
-                            <li><i class="fas fa-check-circle"></i> Image Slider / Hero Section</li>
-                            <li><i class="fas fa-check-circle"></i> Google Map Integration</li>
-                            <li><i class="fas fa-check-circle"></i> SEO Optimized Structure</li>
+                            <li><i class="fas fa-check-circle"></i> SEO Optimized</li>
                         </ul>
-                        
-                        <div class="package-pages">
-                            <h5>Pages Included:</h5>
-                            <div class="page-tags">
-                                <span class="page-tag">Home</span>
-                                <span class="page-tag">About</span>
-                                <span class="page-tag">Services</span>
-                                <span class="page-tag">Portfolio</span>
-                                <span class="page-tag">Blog</span>
-                                <span class="page-tag">Contact</span>
-                            </div>
-                        </div>
-                        
-                        <div class="delivery-time">
-                            <i class="fas fa-clock"></i> Delivery: 5 Days
-                        </div>
-                        
-                        <a href="#contact" class="btn-gradient w-100 mt-3" style="justify-content: center; padding: 0.75rem;">
-                            <i class="fas fa-handshake"></i> Get Started
-                        </a>
+                        <div class="delivery-time"><i class="fas fa-clock"></i> 5 Days</div>
+                        <a href="#contact" class="btn-gradient w-100 mt-3">Get Started</a>
                     </div>
                 </div>
                 
@@ -1280,37 +1433,14 @@
                         </div>
                         <h3 class="package-name">Premium</h3>
                         <div class="package-price">$500–$900 <small>/project</small></div>
-                        <p class="package-description">Full stack solutions for serious businesses</p>
-                        
                         <ul class="package-features">
                             <li><i class="fas fa-check-circle"></i> Full Stack Website</li>
-                            <li><i class="fas fa-check-circle"></i> React / Vue / Angular Frontend</li>
-                            <li><i class="fas fa-check-circle"></i> Node.js / Laravel Backend</li>
-                            <li><i class="fas fa-check-circle"></i> MongoDB / MySQL Database</li>
+                            <li><i class="fas fa-check-circle"></i> React / Laravel</li>
                             <li><i class="fas fa-check-circle"></i> Admin Dashboard</li>
-                            <li><i class="fas fa-check-circle"></i> Login / Register System</li>
                             <li><i class="fas fa-check-circle"></i> API Integration</li>
-                            <li><i class="fas fa-check-circle"></i> Dynamic Content Management</li>
                         </ul>
-                        
-                        <div class="package-pages">
-                            <h5>Example Projects:</h5>
-                            <div class="page-tags">
-                                <span class="page-tag">Business</span>
-                                <span class="page-tag">Blog</span>
-                                <span class="page-tag">Portfolio</span>
-                                <span class="page-tag">Company</span>
-                                <span class="page-tag">Startup</span>
-                            </div>
-                        </div>
-                        
-                        <div class="delivery-time">
-                            <i class="fas fa-clock"></i> Delivery: 7–10 Days
-                        </div>
-                        
-                        <a href="#contact" class="btn-gradient w-100 mt-3" style="justify-content: center; padding: 0.75rem;">
-                            <i class="fas fa-handshake"></i> Get Started
-                        </a>
+                        <div class="delivery-time"><i class="fas fa-clock"></i> 7-10 Days</div>
+                        <a href="#contact" class="btn-gradient w-100 mt-3">Get Started</a>
                     </div>
                 </div>
                 
@@ -1323,66 +1453,15 @@
                         </div>
                         <h3 class="package-name">E-Commerce</h3>
                         <div class="package-price">$700–$1500 <small>/project</small></div>
-                        <p class="package-description">Complete online store solution</p>
-                        
                         <ul class="package-features">
                             <li><i class="fas fa-check-circle"></i> Full E-commerce Store</li>
                             <li><i class="fas fa-check-circle"></i> Product Management</li>
-                            <li><i class="fas fa-check-circle"></i> Shopping Cart System</li>
                             <li><i class="fas fa-check-circle"></i> Payment Integration</li>
                             <li><i class="fas fa-check-circle"></i> Admin Dashboard</li>
-                            <li><i class="fas fa-check-circle"></i> Order Management</li>
-                            <li><i class="fas fa-check-circle"></i> Customer Login System</li>
                         </ul>
-                        
-                        <div class="package-pages">
-                            <h5>Technologies:</h5>
-                            <div class="page-tags">
-                                <span class="page-tag">React</span>
-                                <span class="page-tag">Laravel</span>
-                                <span class="page-tag">Node.js</span>
-                                <span class="page-tag">MongoDB</span>
-                                <span class="page-tag">MySQL</span>
-                            </div>
-                        </div>
-                        
-                        <div class="delivery-time">
-                            <i class="fas fa-clock"></i> Delivery: 10–14 Days
-                        </div>
-                        
-                        <a href="#contact" class="btn-gradient w-100 mt-3" style="justify-content: center; padding: 0.75rem;">
-                            <i class="fas fa-handshake"></i> Get Started
-                        </a>
+                        <div class="delivery-time"><i class="fas fa-clock"></i> 10-14 Days</div>
+                        <a href="#contact" class="btn-gradient w-100 mt-3">Get Started</a>
                     </div>
-                </div>
-            </div>
-            
-            <!-- Extra Services -->
-            <div class="extra-services" data-aos="fade-up">
-                <h3 class="text-center mb-4 gradient-text">🚀 Extra Services</h3>
-                <div class="d-flex flex-wrap justify-content-center">
-                    <span class="service-tag"><i class="fas fa-bolt"></i> Website Speed Optimization <small>$50</small></span>
-                    <span class="service-tag"><i class="fas fa-bug"></i> Website Bug Fix <small>$30</small></span>
-                    <span class="service-tag"><i class="fas fa-paint-brush"></i> Landing Page Design <small>$70</small></span>
-                    <span class="service-tag"><i class="fas fa-cloud-upload-alt"></i> Website Deployment <small>$40</small></span>
-                    <span class="service-tag"><i class="fas fa-chart-line"></i> SEO Optimization <small>$60</small></span>
-                </div>
-            </div>
-            
-            <!-- Services List -->
-            <div class="services-list" data-aos="zoom-in">
-                <h3 class="text-center gradient-text mb-4">⭐ My Core Services</h3>
-                <div class="services-grid">
-                    <div class="service-item"><i class="fas fa-paint-brush"></i> <span>Website Design</span></div>
-                    <div class="service-item"><i class="fas fa-mobile-alt"></i> <span>Responsive Development</span></div>
-                    <div class="service-item"><i class="fas fa-code"></i> <span>Frontend Development</span></div>
-                    <div class="service-item"><i class="fas fa-server"></i> <span>Backend Development</span></div>
-                    <div class="service-item"><i class="fas fa-layer-group"></i> <span>Full Stack Development</span></div>
-                    <div class="service-item"><i class="fas fa-user-tie"></i> <span>Portfolio Websites</span></div>
-                    <div class="service-item"><i class="fas fa-building"></i> <span>Business Websites</span></div>
-                    <div class="service-item"><i class="fas fa-blog"></i> <span>Blog Systems</span></div>
-                    <div class="service-item"><i class="fas fa-chart-pie"></i> <span>Admin Dashboards</span></div>
-                    <div class="service-item"><i class="fas fa-code-branch"></i> <span>API Development</span></div>
                 </div>
             </div>
         </div>
@@ -1396,11 +1475,9 @@
                     <i class="fas fa-code me-2"></i>PORTFOLIO
                 </span>
                 <h2>Featured <span class="gradient-text">Projects</span></h2>
-                <p class="text-secondary">Real-world applications built with modern technologies</p>
             </div>
             
             <div class="row g-4">
-                <!-- Urban Store -->
                 <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
                     <div class="project-card">
                         <div class="project-image">
@@ -1413,20 +1490,12 @@
                         </div>
                         <div class="project-content">
                             <h3>Urban Store</h3>
-                            <p>Modern eCommerce platform with dark mode, product carousel, and 7 fully responsive pages.</p>
-                            <div class="project-links">
-                                <a href="https://asadjutt25.github.io/urban-store" target="_blank" class="project-link">
-                                    <i class="fas fa-external-link-alt"></i> Live Demo
-                                </a>
-                                <a href="#" class="project-link">
-                                    <i class="fab fa-github"></i> Source
-                                </a>
-                            </div>
+                            <p>Modern eCommerce platform with dark mode</p>
+                            <a href="https://asadjutt25.github.io/urban-store" class="project-link">Live Demo →</a>
                         </div>
                     </div>
                 </div>
                 
-                <!-- Student Management -->
                 <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
                     <div class="project-card">
                         <div class="project-image">
@@ -1434,25 +1503,16 @@
                             <div class="project-tags">
                                 <span class="project-tag">Laravel</span>
                                 <span class="project-tag">MySQL</span>
-                                <span class="project-tag">Bootstrap</span>
                             </div>
                         </div>
                         <div class="project-content">
-                            <h3>Student Management System</h3>
-                            <p>Complete student management system with advanced search, data filtering, and intuitive interface.</p>
-                            <div class="project-links">
-                                <a href="#" class="project-link">
-                                    <i class="fas fa-external-link-alt"></i> Live Demo
-                                </a>
-                                <a href="#" class="project-link">
-                                    <i class="fab fa-github"></i> Source
-                                </a>
-                            </div>
+                            <h3>Student Management</h3>
+                            <p>Complete CRUD system with search</p>
+                            <a href="#" class="project-link">Live Demo →</a>
                         </div>
                     </div>
                 </div>
                 
-                <!-- Enterprise CRM -->
                 <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
                     <div class="project-card">
                         <div class="project-image">
@@ -1460,15 +1520,12 @@
                             <div class="project-tags">
                                 <span class="project-tag">Laravel</span>
                                 <span class="project-tag">React</span>
-                                <span class="project-tag">API</span>
                             </div>
                         </div>
                         <div class="project-content">
                             <h3>Enterprise CRM</h3>
-                            <p>Advanced customer relationship management system for large-scale businesses.</p>
-                            <div class="project-links">
-                                <span class="text-secondary">Coming Q3 2026</span>
-                            </div>
+                            <p>Advanced customer management</p>
+                            <span class="text-secondary">Coming Soon</span>
                         </div>
                     </div>
                 </div>
@@ -1476,198 +1533,8 @@
         </div>
     </section>
 
-    <!-- ===== EXPERIENCE & EDUCATION ===== -->
-    <section id="experience" class="section-padding bg-dark">
-        <div class="container">
-            <div class="section-header" data-aos="fade-up">
-                <span class="section-subtitle">
-                    <i class="fas fa-briefcase me-2"></i>BACKGROUND
-                </span>
-                <h2>Experience & <span class="gradient-text">Education</span></h2>
-            </div>
-            
-            <div class="row g-4">
-                <!-- Experience -->
-                <div class="col-lg-6" data-aos="fade-right">
-                    <div class="exp-card">
-                        <h3><i class="fas fa-briefcase me-2 gradient-text"></i> Work Experience</h3>
-                        
-                        <div class="exp-item">
-                            <div class="exp-title">Full Stack Developer</div>
-                            <div class="exp-company">WebEductors · Software Company</div>
-                            <div class="exp-date">2025 - Present · 1+ year</div>
-                            <ul class="exp-list">
-                                <li><i class="fas fa-check-circle"></i> Developed 10+ web applications using Laravel & MySQL</li>
-                                <li><i class="fas fa-check-circle"></i> Built responsive interfaces with Bootstrap & JavaScript</li>
-                                <li><i class="fas fa-check-circle"></i> Led team of 3 junior developers on client projects</li>
-                                <li><i class="fas fa-check-circle"></i> Optimized database queries, improving performance by 40%</li>
-                            </ul>
-                        </div>
-                        
-                        <div class="exp-item">
-                            <div class="exp-title">Freelance Web Developer</div>
-                            <div class="exp-company">Self-Employed · International Clients</div>
-                            <div class="exp-date">2024 - Present</div>
-                            <ul class="exp-list">
-                                <li><i class="fas fa-check-circle"></i> Delivered 15+ projects for clients in USA, UK, UAE</li>
-                                <li><i class="fas fa-check-circle"></i> Specialized in e-commerce and management systems</li>
-                                <li><i class="fas fa-check-circle"></i> 100% client satisfaction rate</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- Education -->
-                <div class="col-lg-6" data-aos="fade-left">
-                    <div class="exp-card">
-                        <h3><i class="fas fa-graduation-cap me-2 gradient-text"></i> Education</h3>
-                        
-                        <div class="exp-item">
-                            <div class="exp-title">BS Computer Science (BSCS)</div>
-                            <div class="exp-company">COMSATS University</div>
-                            <div class="exp-date">2021 - 2025</div>
-                            <p class="text-secondary mt-2">Specialized in Web Development & Database Systems</p>
-                        </div>
-                        
-                        <div class="exp-item">
-                            <div class="exp-title">ICS (Computer Science)</div>
-                            <div class="exp-company">Multan Board</div>
-                            <div class="exp-date">2019 - 2021</div>
-                            <p class="text-secondary mt-2">Grade: A+</p>
-                        </div>
-                        
-                        <div class="exp-item">
-                            <div class="exp-title">Matriculation (Computer Science)</div>
-                            <div class="exp-company">Multan Board</div>
-                            <div class="exp-date">2017 - 2019</div>
-                            <p class="text-secondary mt-2">Grade: A+</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ===== SKILLS SECTION ===== -->
-    <section id="skills" class="section-padding">
-        <div class="container">
-            <div class="section-header" data-aos="fade-up">
-                <span class="section-subtitle">
-                    <i class="fas fa-cog me-2"></i>EXPERTISE
-                </span>
-                <h2>Technical <span class="gradient-text">Skills</span></h2>
-            </div>
-            
-            <div class="row">
-                <div class="col-lg-6 mb-4" data-aos="fade-right">
-                    <h3 class="mb-4">Frontend Development</h3>
-                    
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span>HTML5 / CSS3</span>
-                            <span>95%</span>
-                        </div>
-                        <div class="progress">
-                            <div class="progress-bar" style="width: 95%"></div>
-                        </div>
-                    </div>
-                    
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span>JavaScript (ES6+)</span>
-                            <span>85%</span>
-                        </div>
-                        <div class="progress">
-                            <div class="progress-bar" style="width: 85%"></div>
-                        </div>
-                    </div>
-                    
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span>Bootstrap 5</span>
-                            <span>90%</span>
-                        </div>
-                        <div class="progress">
-                            <div class="progress-bar" style="width: 90%"></div>
-                        </div>
-                    </div>
-                    
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span>React (Basic)</span>
-                            <span>60%</span>
-                        </div>
-                        <div class="progress">
-                            <div class="progress-bar" style="width: 60%"></div>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="col-lg-6 mb-4" data-aos="fade-left">
-                    <h3 class="mb-4">Backend & Database</h3>
-                    
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span>Laravel</span>
-                            <span>90%</span>
-                        </div>
-                        <div class="progress">
-                            <div class="progress-bar" style="width: 90%"></div>
-                        </div>
-                    </div>
-                    
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span>PHP</span>
-                            <span>85%</span>
-                        </div>
-                        <div class="progress">
-                            <div class="progress-bar" style="width: 85%"></div>
-                        </div>
-                    </div>
-                    
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span>MySQL</span>
-                            <span>90%</span>
-                        </div>
-                        <div class="progress">
-                            <div class="progress-bar" style="width: 90%"></div>
-                        </div>
-                    </div>
-                    
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span>Node.js / Express</span>
-                            <span>50%</span>
-                        </div>
-                        <div class="progress">
-                            <div class="progress-bar" style="width: 50%"></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="row mt-5">
-                <div class="col-12" data-aos="zoom-in">
-                    <h3 class="mb-4 text-center">Tools & Technologies</h3>
-                    <div class="d-flex flex-wrap gap-3 justify-content-center">
-                        <span class="project-tag" style="font-size: 0.9rem;">Git</span>
-                        <span class="project-tag" style="font-size: 0.9rem;">GitHub</span>
-                        <span class="project-tag" style="font-size: 0.9rem;">VS Code</span>
-                        <span class="project-tag" style="font-size: 0.9rem;">Postman</span>
-                        <span class="project-tag" style="font-size: 0.9rem;">Composer</span>
-                        <span class="project-tag" style="font-size: 0.9rem;">npm</span>
-                        <span class="project-tag" style="font-size: 0.9rem;">Figma</span>
-                        <span class="project-tag" style="font-size: 0.9rem;">Chrome DevTools</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ===== CONTACT SECTION ===== -->
-    <section id="contact" class="section-padding bg-dark">
+    <!-- ===== CONTACT SECTION ===== (WITH WORKING FORM) -->
+    <section id="contact" class="contact-section">
         <div class="container">
             <div class="section-header" data-aos="fade-up">
                 <span class="section-subtitle">
@@ -1691,7 +1558,7 @@
                             
                             <div class="contact-detail">
                                 <i class="fas fa-envelope"></i>
-                                <span>asad@example.com</span>
+                                <span>asadshabbir7373@gmail.com</span>
                             </div>
                             
                             <div class="contact-detail">
@@ -1707,32 +1574,58 @@
                     </div>
                     
                     <div class="col-lg-7">
-                        <form class="contact-form">
-                            <div class="row">
-                                <div class="col-md-6">
-                                    <input type="text" placeholder="Your name" required>
-                                </div>
-                                <div class="col-md-6">
-                                    <input type="email" placeholder="Email" required>
-                                </div>
-                                <div class="col-12">
-                                    <select>
-                                        <option selected disabled>Select a package</option>
-                                        <option>Basic Package ($80–$120)</option>
-                                        <option>Standard Package ($200–$350)</option>
-                                        <option>Premium Package ($500–$900)</option>
-                                        <option>E-Commerce Package ($700–$1500)</option>
-                                    </select>
-                                </div>
-                                <div class="col-12">
-                                    <textarea rows="4" placeholder="Tell me about your project" required></textarea>
-                                </div>
-                                <div class="col-12">
-                                    <button type="submit" class="btn-gradient w-100">
-                                        <i class="fas fa-paper-plane"></i> Send message
-                                    </button>
-                                </div>
+                        <!-- Web3Forms Form with YOUR Access Key -->
+                        <form id="contact-form" class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+                            <!-- ✅ YOUR ACCESS KEY (ALREADY SET) -->
+                            <input type="hidden" name="access_key" value="50a79793-6b63-452e-b686-f5ec60df664a">
+                            
+                            <!-- Optional Settings -->
+                            <input type="hidden" name="subject" value="New Portfolio Contact - AsadShabbir.dev">
+                            <input type="checkbox" name="botcheck" style="display: none;">
+                            
+                            <!-- Name Field -->
+                            <div class="form-group">
+                                <label><i class="fas fa-user me-2"></i>Full Name</label>
+                                <input type="text" name="name" placeholder="Enter your full name" required>
                             </div>
+                            
+                            <!-- Email Field -->
+                            <div class="form-group">
+                                <label><i class="fas fa-envelope me-2"></i>Email Address</label>
+                                <input type="email" name="email" placeholder="Enter your email" required>
+                            </div>
+                            
+                            <!-- WhatsApp Field (Optional) -->
+                            <div class="form-group">
+                                <label><i class="fab fa-whatsapp me-2"></i>WhatsApp Number (Optional)</label>
+                                <input type="tel" name="whatsapp" placeholder="e.g., +92 300 1234567">
+                            </div>
+                            
+                            <!-- Package Selection -->
+                            <div class="form-group">
+                                <label><i class="fas fa-box me-2"></i>Select Package</label>
+                                <select name="package" required>
+                                    <option value="" disabled selected>Choose a package</option>
+                                    <option value="Basic Package ($80-$120)">Basic Package ($80–$120)</option>
+                                    <option value="Standard Package ($200-$350)">Standard Package ($200–$350)</option>
+                                    <option value="Premium Package ($500-$900)">Premium Package ($500–$900)</option>
+                                    <option value="E-Commerce Package ($700-$1500)">E-Commerce Package ($700–$1500)</option>
+                                </select>
+                            </div>
+                            
+                            <!-- Message Field -->
+                            <div class="form-group">
+                                <label><i class="fas fa-comment me-2"></i>Project Details</label>
+                                <textarea rows="4" name="message" placeholder="Tell me about your project idea, requirements, and timeline..." required></textarea>
+                            </div>
+                            
+                            <!-- Submit Button -->
+                            <button type="submit" class="btn-gradient">
+                                <i class="fas fa-paper-plane"></i> Send Message
+                            </button>
+                            
+                            <!-- Form Status Message -->
+                            <div id="form-status" class="form-message" style="display: none;"></div>
                         </form>
                     </div>
                 </div>
@@ -1756,7 +1649,7 @@
             </div>
             
             <div class="copyright">
-                © 2026 Asad Shabbir · Full Stack Web Development Packages. All rights reserved.
+                © 2026 Asad Shabbir · Full Stack Developer. All rights reserved.
             </div>
         </div>
     </footer>
@@ -1794,7 +1687,6 @@
                         block: 'start'
                     });
                     
-                    // Close mobile menu
                     const navbarCollapse = document.querySelector('.navbar-collapse');
                     if (navbarCollapse.classList.contains('show')) {
                         navbarCollapse.classList.remove('show');
@@ -1803,13 +1695,49 @@
             });
         });
         
-        // Form submission
-        const contactForm = document.querySelector('.contact-form');
-        if (contactForm) {
-            contactForm.addEventListener('submit', (e) => {
+        // Web3Forms Form Submission
+        const form = document.getElementById('contact-form');
+        const formStatus = document.getElementById('form-status');
+        
+        if (form) {
+            form.addEventListener('submit', async function(e) {
                 e.preventDefault();
-                alert('Thank you for your message! I will respond within 24 hours.');
-                contactForm.reset();
+                
+                formStatus.style.display = 'block';
+                formStatus.className = 'form-message';
+                formStatus.textContent = '⏳ Sending message...';
+                
+                const formData = new FormData(form);
+                const data = Object.fromEntries(formData.entries());
+                
+                try {
+                    const response = await fetch('https://api.web3forms.com/submit', {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json',
+                            'Accept': 'application/json'
+                        },
+                        body: JSON.stringify(data)
+                    });
+                    
+                    const result = await response.json();
+                    
+                    if (response.status === 200) {
+                        formStatus.className = 'form-message success';
+                        formStatus.textContent = '✅ Thank you! Your message has been sent. I will respond within 24 hours.';
+                        form.reset();
+                        
+                        setTimeout(() => {
+                            formStatus.style.display = 'none';
+                        }, 5000);
+                    } else {
+                        formStatus.className = 'form-message error';
+                        formStatus.textContent = '❌ ' + (result.message || 'Something went wrong. Please try again.');
+                    }
+                } catch (error) {
+                    formStatus.className = 'form-message error';
+                    formStatus.textContent = '❌ Network error. Please check your connection.';
+                }
             });
         }
     </script>
